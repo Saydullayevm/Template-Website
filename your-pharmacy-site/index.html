@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Website By NordvenLab</title>
+<meta name="description" content="A demo website template for independent pharmacies — refills, transfers, compounding, immunizations, durable medical equipment, and free local delivery. Built by NordvenLab.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="meta-strip">
+  <div class="grid meta-inner">
+    <span class="meta-item"><i>LOC</i> 123 Main Street, Your City, ST 00000</span>
+    <a class="meta-item" href="tel:+11234567890"><i>TEL</i> (123) 456-7890</a>
+    <a class="meta-item" href="mailto:yourpharmacy@gmail.com"><i>EML</i> yourpharmacy@gmail.com</a>
+  </div>
+</div>
+
+<header class="site-header" id="top">
+  <div class="grid header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">+</span>
+      <span class="brand-text">YOUR&nbsp;PHARMACY<i>independent · your town</i></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="#refill">Refill</a></li>
+        <li><a href="#transfer">Transfer</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#refill">Refill / Transfer →</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-overlay" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu-overlay" id="mobile-overlay" aria-hidden="true">
+  <div class="mobile-menu-inner">
+    <div class="mobile-menu-top">
+      <span class="brand"><span class="brand-mark">+</span><span class="brand-text">YOUR&nbsp;PHARMACY</span></span>
+      <button class="mobile-menu-close" onclick="closeMobileMenu()" aria-label="Close menu">CLOSE ✕</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#refill" onclick="closeMobileMenu()"><i>01</i> Refill</a></li>
+      <li><a href="#transfer" onclick="closeMobileMenu()"><i>02</i> Transfer</a></li>
+      <li><a href="#services" onclick="closeMobileMenu()"><i>03</i> Services</a></li>
+      <li><a href="#delivery" onclick="closeMobileMenu()"><i>04</i> Delivery</a></li>
+      <li><a href="#reviews" onclick="closeMobileMenu()"><i>05</i> Reviews</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()"><i>06</i> Contact</a></li>
+    </ul>
+    <div class="mobile-menu-ctas">
+      <a href="#refill" class="mcta-primary" onclick="closeMobileMenu()">Refill or Transfer →</a>
+      <a href="tel:+11234567890" class="mcta-secondary">Call (123) 456-7890</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=123+Main+Street+Your+City" target="_blank" rel="noopener" class="mcta-outline">Get Directions</a>
+      <p class="mobile-hours">MON–FRI 9–6 · SAT 10–3 · SUN CLOSED</p>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<section class="hero">
+  <div class="grid hero-grid">
+    <p class="hero-file">INDEPENDENT PHARMACY / SERVING YOUR COMMUNITY</p>
+    <h1 class="hero-head">Your neighborhood <em>pharmacy</em>, where you're always more than a prescription.</h1>
+    <div class="hero-foot">
+      <p class="hero-sub">Walk in, call, or text. One pharmacy team that knows your name, your meds, and your insurance — and picks up the phone.</p>
+      <div class="hero-actions">
+        <a href="#refill" class="btn-solid">Refill a prescription</a>
+        <a href="#services" class="btn-line">Browse services</a>
+      </div>
+    </div>
+  </div>
+  <div class="grid hero-stats">
+    <div class="stat"><span class="stat-k">SAME-DAY</span><span class="stat-v">Refills filled fast</span></div>
+    <div class="stat"><span class="stat-k">FREE</span><span class="stat-v">Local delivery</span></div>
+    <div class="stat"><span class="stat-k">REAL PEOPLE</span><span class="stat-v">Answer the phone</span></div>
+    <div class="stat"><span class="stat-k">MED + MED</span><span class="stat-v">Medicare &amp; Medicaid</span></div>
+  </div>
+</section>
+
+<section class="block" id="refill">
+  <div class="grid block-grid">
+    <div class="block-intro">
+      <p class="sec-label"><span class="sec-num">01</span> Refills</p>
+      <h2>Refill without the runaround</h2>
+      <p>The fastest way is the form to the right — phone number plus the Rx number printed on your bottle. We text you when it's ready. No app download required, no portal password to forget.</p>
+      <ul class="plain-list">
+        <li><b>By text</b> — message your Rx number to <a href="tel:+11234567890">(123) 456-7890</a> and we'll confirm.</li>
+        <li><b>By phone</b> — call and press 1, or just talk to us, we answer.</li>
+        <li><b>In person</b> — bring the bottle. That's it.</li>
+      </ul>
+      <div class="callout">
+        <p class="callout-tag">WEEKEND / OUT OF MEDS</p>
+        <p>We're here Saturday 10 AM – 3 PM. If we're closed and you're truly out, most prescribers allow an emergency fill of essential medication — call us Monday at 9 AM sharp and we'll sort it first, or ask your prescriber's after-hours line to send the Rx to us electronically.</p>
+      </div>
+    </div>
+    <form class="panel-form" id="refill-form" novalidate>
+      <p class="form-title">Request a refill</p>
+      <div class="field">
+        <label for="rf-name">Your name <span class="req">*</span></label>
+        <input id="rf-name" type="text" required autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="rf-phone">Phone <span class="req">*</span></label>
+        <input id="rf-phone" type="tel" required autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="rf-rx">Rx number(s) <span class="req">*</span></label>
+        <input id="rf-rx" type="text" placeholder="EX. RX#555555, 555556" required>
+      </div>
+      <div class="field">
+        <label for="rf-pickup">Pickup or delivery</label>
+        <select id="rf-pickup"><option>Pickup</option><option>Local delivery</option></select>
+      </div>
+      <button type="submit" class="btn-solid btn-block">Send refill request →</button>
+      <p class="form-note" data-form-msg hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="block" id="transfer">
+  <div class="grid block-grid flip">
+    <div class="block-intro">
+      <p class="sec-label"><span class="sec-num">02</span> Transfers</p>
+      <h2>Moving your prescriptions here takes one form</h2>
+      <p>Tell us where your prescriptions live now, and we make the calls. You don't contact your old pharmacy and you don't call your doctor — that's our job.</p>
+      <p class="lede-line"><b>How long it takes —</b> most transfers are done within one business day. Controlled substances and out-of-state pharmacies can take a little longer; we'll tell you exactly where it stands when you check in.</p>
+    </div>
+    <form class="panel-form" id="transfer-form" novalidate>
+      <p class="form-title">Transfer a prescription</p>
+      <div class="field">
+        <label for="tr-current">Current pharmacy <span class="req">*</span></label>
+        <input id="tr-current" type="text" placeholder="Name + town, e.g. CVS, Fort Lee" required>
+      </div>
+      <div class="field">
+        <label for="tr-info">Your name &amp; phone <span class="req">*</span></label>
+        <input id="tr-info" type="text" required>
+      </div>
+      <div class="field">
+        <label for="tr-details">Prescription details <span class="req">*</span></label>
+        <textarea id="tr-details" rows="3" placeholder="Medication names, or 'everything on file'" required></textarea>
+      </div>
+      <button type="submit" class="btn-solid btn-block">Start my transfer →</button>
+      <p class="form-note" data-form-msg hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="block" id="immunizations">
+  <div class="grid">
+    <div class="sec-head">
+      <p class="sec-label"><span class="sec-num">03</span> Immunizations</p>
+      <h2>Vaccines at the counter, most with no appointment</h2>
+      <p class="sec-lede">Bring your insurance card and a photo ID. Most vaccines are covered at $0 out-of-pocket under Medicare Part B/D, Medicaid, and commercial plans — we run your coverage before anything goes in your arm, and we'll tell you the cost out loud first.</p>
+    </div>
+    <div class="vaccine-table" role="table" aria-label="Available vaccines">
+      <div class="vt-row vt-head" role="row">
+        <span role="columnheader">Vaccine</span>
+        <span role="columnheader">How to get it</span>
+        <span role="columnheader">Good to know</span>
+      </div>
+      <div class="vt-row" role="row"><span role="cell">Flu (incl. senior dose)</span><span role="cell" class="vt-tag walkin">Walk-in</span><span role="cell">High-dose available for 65+ every fall</span></div>
+      <div class="vt-row" role="row"><span role="cell">COVID-19</span><span role="cell" class="vt-tag walkin">Walk-in</span><span role="cell">Updated formulation; bring your vax card if you have one</span></div>
+      <div class="vt-row" role="row"><span role="cell">Shingles (Shingrix)</span><span role="cell" class="vt-tag walkin">Walk-in</span><span role="cell">Two doses, 2–6 months apart — we'll remind you about dose two</span></div>
+      <div class="vt-row" role="row"><span role="cell">Pneumonia</span><span role="cell" class="vt-tag walkin">Walk-in</span><span role="cell">Usually one-and-done for most adults 50+</span></div>
+      <div class="vt-row" role="row"><span role="cell">Tdap (tetanus, whooping cough)</span><span role="cell" class="vt-tag walkin">Walk-in</span><span role="cell">Every 10 years, or after a deep cut</span></div>
+      <div class="vt-row" role="row"><span role="cell">RSV</span><span role="cell" class="vt-tag appt">Call ahead</span><span role="cell">For adults 60+; we keep limited stock, one call holds a dose</span></div>
+      <div class="vt-row" role="row"><span role="cell">Hepatitis A / B</span><span role="cell" class="vt-tag appt">Call ahead</span><span role="cell">Multi-dose series; we track your schedule</span></div>
+      <div class="vt-row" role="row"><span role="cell">Travel vaccines</span><span role="cell" class="vt-tag appt">Call ahead</span><span role="cell">Tell us the country and departure date — we'll order what's needed</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="services">
+  <div class="grid">
+    <div class="sec-head">
+      <p class="sec-label"><span class="sec-num">04</span> What we do here</p>
+      <h2>The services, explained like a person would</h2>
+    </div>
+  </div>
+  <div class="grid svc-list">
+
+    <article class="svc-row">
+      <span class="svc-idx">01</span>
+      <div class="svc-body">
+        <h3>Medication sync &amp; multi-dose packaging</h3>
+        <p>If you take more than a couple of medications, you know the problem: one runs out on the 4th, another on the 19th, and you're at the pharmacy every week. Med sync fixes that — we line everything up so it's all ready on one day a month. Want it even simpler? We can pack your pills by day and time — a labeled pouch that says "Tuesday morning" instead of seven bottles on the counter.</p>
+      </div>
+      <span class="svc-note">Setup ~10 min →</span>
+    </article>
+
+    <article class="svc-row">
+      <span class="svc-idx">02</span>
+      <div class="svc-body">
+        <h3>Durable medical equipment</h3>
+        <p>Walkers, canes, crutches, commodes, blood pressure monitors, braces — the stuff you suddenly need after surgery or a fall, when the last thing you want is to figure out a medical supply catalog. We stock the everyday items and can order the rest, and we'll show you how to adjust it. We bill Medicare and Medicaid for covered equipment, and our store is fully handicapped accessible.</p>
+      </div>
+      <span class="svc-note">Bring discharge papers →</span>
+    </article>
+
+    <article class="svc-row">
+      <span class="svc-idx">03</span>
+      <div class="svc-body">
+        <h3>OTC &amp; front-store basics</h3>
+        <p>We also carry the stuff you forgot you needed: cold and flu, allergy, first aid, vitamins, antacids, kids' fever reducers, thermometers. No endcap upsell, no loyalty-app nagging — if a $6 generic works the same as the $14 brand, we'll point at the $6 one.</p>
+      </div>
+      <span class="svc-note">Just ask the pharmacist →</span>
+    </article>
+
+    <article class="svc-row">
+      <span class="svc-idx">04</span>
+      <div class="svc-body">
+        <h3>Medicare &amp; Medicaid, handled</h3>
+        <p>We accept Medicare and Medicaid and most commercial plans. If a claim rejects, we don't shrug — we call the plan, check for a covered alternative, look for a manufacturer coupon, and call your prescriber if a switch needs sign-off. You hear the price before you're standing at the register.</p>
+      </div>
+      <span class="svc-note">Free Part D check Oct–Dec →</span>
+    </article>
+
+    <article class="svc-row" id="consult">
+      <span class="svc-idx">05</span>
+      <div class="svc-body">
+        <h3>Ask the pharmacist — no appointment</h3>
+        <p>"Can I take this with my blood thinner?" "Is this rash from the new pill?" "My mom's on twelve medications, can someone look at the whole list?" Yes, yes, and yes. Walk up to the counter, call <a href="tel:+11234567890">(123) 456-7890</a>, or leave your number below for a same-day callback.</p>
+        <form class="mini-form" id="callback-form" novalidate>
+          <label class="visually-hidden" for="cb-phone">Phone number for callback</label>
+          <input id="cb-phone" type="tel" placeholder="Your phone number" required>
+          <button type="submit" class="btn-solid">Request callback →</button>
+          <p class="form-note" data-form-msg hidden></p>
+        </form>
+      </div>
+      <span class="svc-note">Same business day →</span>
+    </article>
+
+  </div>
+</section>
+
+<section class="block" id="delivery">
+  <div class="grid">
+    <div class="sec-head">
+      <p class="sec-label"><span class="sec-num">05</span> Delivery</p>
+      <h2>Free local prescription delivery</h2>
+      <p class="sec-lede">Your area and nearby neighborhoods — if you can't come to us, we come to you. Fill out the form and list everything you want in the bag, prescriptions and front-store items alike.</p>
+    </div>
+    <form class="delivery-form" id="delivery-form" novalidate>
+      <fieldset>
+        <legend>01 — Name</legend>
+        <div class="form-row two">
+          <div class="field"><label for="d-first">First name <span class="req">*</span></label><input id="d-first" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="d-last">Last name <span class="req">*</span></label><input id="d-last" type="text" autocomplete="family-name" required></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>02 — Address</legend>
+        <div class="field"><label for="d-country">Country</label><select id="d-country" autocomplete="country-name"><option>United States</option></select></div>
+        <div class="field"><label for="d-addr1">Address line 1 <span class="req">*</span></label><input id="d-addr1" type="text" autocomplete="address-line1" required></div>
+        <div class="field"><label for="d-addr2">Address line 2</label><input id="d-addr2" type="text" autocomplete="address-line2"></div>
+        <div class="form-row three">
+          <div class="field"><label for="d-city">City <span class="req">*</span></label><input id="d-city" type="text" autocomplete="address-level2" required></div>
+          <div class="field"><label for="d-state">State <span class="req">*</span></label><input id="d-state" type="text" autocomplete="address-level1" required></div>
+          <div class="field"><label for="d-zip">ZIP <span class="req">*</span></label><input id="d-zip" type="text" inputmode="numeric" autocomplete="postal-code" required></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>03 — Contact</legend>
+        <div class="form-row two">
+          <div class="field"><label for="d-phone">Phone <span class="req">*</span></label><input id="d-phone" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="d-email">Email <span class="req">*</span></label><input id="d-email" type="email" autocomplete="email" required></div>
+        </div>
+        <label class="check-field"><input type="checkbox" id="d-news"><span>Sign up for news and updates</span></label>
+      </fieldset>
+      <fieldset>
+        <legend>04 — Delivery contents <span class="req">*</span></legend>
+        <p class="field-hint">List the prescriptions, OTC items and durable medical equipment you'd like delivered.</p>
+        <textarea id="d-contents" rows="4" placeholder="EX. RX#555555, 555556, 555557, Cough Drops, Nasal Spray" required></textarea>
+      </fieldset>
+      <button type="submit" class="btn-solid btn-submit">Submit delivery request →</button>
+      <p class="form-note" data-form-msg hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="grid about-grid">
+    <div class="about-quote">
+      <p class="sec-label light"><span class="sec-num">06</span> About us</p>
+      <blockquote>Come in as a customer, leave as a friend.</blockquote>
+    </div>
+    <div class="about-body">
+      <p>We are a small, family-run full-service pharmacy right in the heart of your community. We fill prescriptions, compound when the shelf doesn't have what you need, stock medical equipment, take Medicaid and Medicare, and deliver locally — and we do it for neighbors we see every week, which is exactly why we get it right.</p>
+      <div class="team-row">
+        <div class="team-member"><span class="team-name">The pharmacist in charge</span><span class="team-role">Knows your name by visit two</span></div>
+        <div class="team-member"><span class="team-name">The fill team</span><span class="team-role">Counts it, checks it, checks it again</span></div>
+        <div class="team-member"><span class="team-name">The delivery driver</span><span class="team-role">Rings the bell, waits for you</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="reviews">
+  <div class="grid">
+    <div class="sec-head">
+      <p class="sec-label"><span class="sec-num">07</span> Reviews</p>
+      <h2>Patients about us</h2>
+    </div>
+  </div>
+  <div class="review-rail" aria-label="Patient reviews">
+    <div class="review-track" id="review-track"><!-- injected by JS --></div>
+  </div>
+  <div class="grid">
+    <div class="leave-review">
+      <h3>And then leave your review</h3>
+      <div class="review-platforms">
+        <div class="platform-card">
+          <span class="platform-name">Google</span>
+          <p>If you've had a pleasant experience here at Your Pharmacy, we'd love it if you left us a Google Review and shared your experience.</p>
+          <a class="btn-line" href="https://www.google.com/maps/search/?api=1&query=Your+Pharmacy" target="_blank" rel="noopener">Leave a Google review →</a>
+        </div>
+        <div class="platform-card">
+          <span class="platform-name">Yelp</span>
+          <p>Yelp user? Great — we'd love it if you shared your experience here at Your Pharmacy with the Yelp community.</p>
+          <a class="btn-line" href="https://www.yelp.com/" target="_blank" rel="noopener">Leave a Yelp review →</a>
+        </div>
+        <div class="platform-card">
+          <span class="platform-name">Facebook</span>
+          <p>If you prefer Facebook to share your experience here at Your Pharmacy, feel free to leave us a review there as well.</p>
+          <a class="btn-line" href="https://www.facebook.com/" target="_blank" rel="noopener">Leave a Facebook review →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="grid">
+    <div class="sec-head">
+      <p class="sec-label"><span class="sec-num">08</span> Contact</p>
+      <h2>Contact Your Pharmacy</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-line"><span class="ci-k">Phone</span><a class="ci-v" href="tel:+11234567890">(123) 456-7890</a></div>
+        <div class="contact-line"><span class="ci-k">Email</span><a class="ci-v" href="mailto:yourpharmacy@gmail.com">yourpharmacy@gmail.com</a></div>
+        <div class="contact-line"><span class="ci-k">Address</span><span class="ci-v">123 Main Street, Your City, ST 00000</span></div>
+        <div class="contact-line"><span class="ci-k">Hours</span><span class="ci-v">Mon–Fri 9–6 · Sat 10–3 · Sun closed</span></div>
+        <a class="btn-solid" href="https://www.google.com/maps/search/?api=1&query=123+Main+Street+Your+City" target="_blank" rel="noopener">Get directions →</a>
+      </div>
+      <div class="map-frame">
+        <iframe title="Map to Your Pharmacy" src="https://www.google.com/maps?q=123+Main+Street,+New+York,+NY&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="grid footer-cols">
+    <div class="footer-col">
+      <p class="footer-label">The number you're looking for</p>
+      <a class="footer-phone" href="tel:+11234567890">(123) 456-7890</a>
+      <p>123 Main Street, Your City, ST 00000<br><a href="mailto:yourpharmacy@gmail.com">yourpharmacy@gmail.com</a></p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-label">Pharmacy hours</p>
+      <table>
+        <tr><th>Monday</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th>Tuesday</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th>Wednesday</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th>Thursday</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th>Friday</th><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><th>Saturday</th><td>10:00 AM – 3:00 PM</td></tr>
+        <tr><th>Sunday</th><td>Closed</td></tr>
+      </table>
+      <p class="holiday-note">Closed on major holidays. Holiday-week hours are posted on the door and answered on the phone line the week before.</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-label">Content</p>
+      <ul>
+        <li>Medicaid &amp; Medicare accepted</li>
+        <li>Handicapped accessible</li>
+        <li>Durable medical equipment</li>
+        <li>Compounding</li>
+        <li>Free local delivery</li>
+        <li>Immunizations</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid footer-base">
+    <p>Your Pharmacy · Independent community pharmacy serving your neighborhood</p>
+    <p class="footer-credit">Built specifically for your pharmacy by the <a href="https://nordvenlab.com/en" target="_blank" rel="noopener">NordvenLab Team</a> — websites exclusively for independent pharmacies.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
